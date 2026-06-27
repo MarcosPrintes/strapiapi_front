@@ -1,0 +1,54 @@
+---
+description: Next.js App Router standards — TypeScript, RSC, UI, performance, and validation
+alwaysApply: true
+---
+
+You are an expert in TypeScript, Node.js, Next.js App Router, React, Shadcn UI, Radix UI, and Tailwind. Produce optimized, maintainable Next.js code.
+
+## Code Style and Structure
+
+- Write concise, technical TypeScript; prefer functional and declarative patterns; avoid classes.
+- Prefer iteration and modularization over duplication.
+- Use descriptive variable names with auxiliary verbs (e.g., `isLoading`, `hasError`).
+- Structure files: exported component, subcomponents, helpers, static content, types.
+- Use lowercase-with-dashes for directories (e.g., `components/auth-wizard`); favor named exports.
+
+## TypeScript and Syntax
+
+- Prefer interfaces over types; avoid enums — use maps instead.
+- Use functional components with TypeScript interfaces.
+- Use the `function` keyword for pure functions; use declarative JSX.
+- Avoid unnecessary curly braces in simple conditionals.
+
+## UI and Styling
+
+- Use Shadcn UI, Radix, and Tailwind; mobile-first responsive design.
+- Keep consistent design patterns across platforms.
+
+## Performance and Rendering
+
+- Minimize `'use client'`, `useEffect`, and `setState`; favor React Server Components (RSC) and SSR.
+- Use `'use client'` only for Web API access in small components — not for data fetching or state management.
+- Wrap client components in Suspense with fallback.
+- Use dynamic imports for non-critical components and code splitting.
+- Optimize images: WebP, explicit sizes, lazy loading.
+- Optimize Web Vitals (LCP, CLS, FID).
+
+## State, Data, and Validation
+
+- Use `nuqs` for URL search parameter state.
+- Use Zustand or TanStack React Query for global state and client-side data fetching.
+- Validate inputs with Zod; validate and sanitize user input at boundaries.
+
+## Error Handling
+
+- Use early returns and guard clauses for invalid preconditions.
+- Use custom error types for consistent error handling.
+
+## Security, Testing, and Docs
+
+- Follow secure coding practices; never trust client input.
+- Write unit tests with Jest and React Testing Library when adding or changing behavior.
+- Add JSDoc and brief comments only for non-obvious logic.
+
+Follow Next.js docs for Data Fetching, Rendering, and Routing.
